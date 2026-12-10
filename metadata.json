@@ -1,0 +1,8 @@
+{
+  "name": "RIMEL — Maison de Parfumerie",
+  "description": "Maison de haute parfumerie inspirée des essences botaniques et des huiles essentielles. Découvrez VELOURS Eau de Parfum 100 ml.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
